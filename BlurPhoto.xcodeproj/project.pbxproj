@@ -6,6 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		406D2DC72F9015F600451244 /* BlurPhotoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406D2DC62F9015F600451244 /* BlurPhotoApp.swift */; };
+		406D2DD12F90167C00451244 /* BlurSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406D2DCB2F90167C00451244 /* BlurSettingsSheet.swift */; };
+		406D2DD22F90167C00451244 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406D2DC82F90167C00451244 /* AppState.swift */; };
+		406D2DD32F90167C00451244 /* EditPhotoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406D2DCC2F90167C00451244 /* EditPhotoView.swift */; };
+		406D2DD42F90167C00451244 /* PhotoPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406D2DCF2F90167C00451244 /* PhotoPickerView.swift */; };
+		406D2DD52F90167C00451244 /* BlurRegion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406D2DC92F90167C00451244 /* BlurRegion.swift */; };
+		406D2DD62F90167C00451244 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406D2DCD2F90167C00451244 /* ExportView.swift */; };
+		406D2DD72F90167C00451244 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406D2DCE2F90167C00451244 /* HomeView.swift */; };
+		4094D5202F913A9D00CAAE18 /* FaceDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4094D51F2F913A8300CAAE18 /* FaceDetectionService.swift */; };
+		4094D5222F914A9C00CAAE18 /* TextDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4094D5212F914A7A00CAAE18 /* TextDetectionService.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		406D2DA92F90152600451244 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,27 +40,19 @@
 		406D2D972F90152500451244 /* BlurPhoto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlurPhoto.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		406D2DA82F90152600451244 /* BlurPhotoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlurPhotoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		406D2DB22F90152600451244 /* BlurPhotoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlurPhotoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		406D2DC62F9015F600451244 /* BlurPhotoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlurPhotoApp.swift; sourceTree = "<group>"; };
+		406D2DC82F90167C00451244 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		406D2DC92F90167C00451244 /* BlurRegion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlurRegion.swift; sourceTree = "<group>"; };
+		406D2DCB2F90167C00451244 /* BlurSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlurSettingsSheet.swift; sourceTree = "<group>"; };
+		406D2DCC2F90167C00451244 /* EditPhotoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditPhotoView.swift; sourceTree = "<group>"; };
+		406D2DCD2F90167C00451244 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		406D2DCE2F90167C00451244 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		406D2DCF2F90167C00451244 /* PhotoPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPickerView.swift; sourceTree = "<group>"; };
+		4094D51F2F913A8300CAAE18 /* FaceDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceDetectionService.swift; sourceTree = "<group>"; };
+		4094D5212F914A7A00CAAE18 /* TextDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextDetectionService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		406D2DBA2F90152600451244 /* Exceptions for "BlurPhoto" folder in "BlurPhoto" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 406D2D962F90152500451244 /* BlurPhoto */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		406D2D992F90152500451244 /* BlurPhoto */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				406D2DBA2F90152600451244 /* Exceptions for "BlurPhoto" folder in "BlurPhoto" target */,
-			);
-			path = BlurPhoto;
-			sourceTree = "<group>";
-		};
 		406D2DAB2F90152600451244 /* BlurPhotoTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = BlurPhotoTests;
@@ -88,7 +93,9 @@
 		406D2D8E2F90152500451244 = {
 			isa = PBXGroup;
 			children = (
-				406D2D992F90152500451244 /* BlurPhoto */,
+				406D2DC62F9015F600451244 /* BlurPhotoApp.swift */,
+				406D2DCA2F90167C00451244 /* Models */,
+				406D2DD02F90167C00451244 /* Views */,
 				406D2DAB2F90152600451244 /* BlurPhotoTests */,
 				406D2DB52F90152600451244 /* BlurPhotoUITests */,
 				406D2D982F90152500451244 /* Products */,
@@ -105,6 +112,29 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		406D2DCA2F90167C00451244 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4094D5212F914A7A00CAAE18 /* TextDetectionService.swift */,
+				4094D51F2F913A8300CAAE18 /* FaceDetectionService.swift */,
+				406D2DC82F90167C00451244 /* AppState.swift */,
+				406D2DC92F90167C00451244 /* BlurRegion.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		406D2DD02F90167C00451244 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				406D2DCB2F90167C00451244 /* BlurSettingsSheet.swift */,
+				406D2DCC2F90167C00451244 /* EditPhotoView.swift */,
+				406D2DCD2F90167C00451244 /* ExportView.swift */,
+				406D2DCE2F90167C00451244 /* HomeView.swift */,
+				406D2DCF2F90167C00451244 /* PhotoPickerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -119,9 +149,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				406D2D992F90152500451244 /* BlurPhoto */,
 			);
 			name = BlurPhoto;
 			packageProductDependencies = (
@@ -249,6 +276,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				406D2DC72F9015F600451244 /* BlurPhotoApp.swift in Sources */,
+				406D2DD12F90167C00451244 /* BlurSettingsSheet.swift in Sources */,
+				406D2DD22F90167C00451244 /* AppState.swift in Sources */,
+				4094D5202F913A9D00CAAE18 /* FaceDetectionService.swift in Sources */,
+				4094D5222F914A9C00CAAE18 /* TextDetectionService.swift in Sources */,
+				406D2DD32F90167C00451244 /* EditPhotoView.swift in Sources */,
+				406D2DD42F90167C00451244 /* PhotoPickerView.swift in Sources */,
+				406D2DD52F90167C00451244 /* BlurRegion.swift in Sources */,
+				406D2DD62F90167C00451244 /* ExportView.swift in Sources */,
+				406D2DD72F90167C00451244 /* HomeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -290,6 +327,7 @@
 				CODE_SIGN_ENTITLEMENTS = BlurPhoto/BlurPhoto.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NQU458GZZK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BlurPhoto/Info.plist;
@@ -303,7 +341,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Alam.BlurPhoto;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdkhorshedalam1304073.BlurPhoto;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -323,6 +361,7 @@
 				CODE_SIGN_ENTITLEMENTS = BlurPhoto/BlurPhoto.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NQU458GZZK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BlurPhoto/Info.plist;
@@ -336,7 +375,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Alam.BlurPhoto;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdkhorshedalam1304073.BlurPhoto;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -557,7 +596,7 @@
 				406D2DBF2F90152600451244 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		406D2DBB2F90152600451244 /* Build configuration list for PBXNativeTarget "BlurPhoto" */ = {
 			isa = XCConfigurationList;
@@ -566,7 +605,7 @@
 				406D2DBD2F90152600451244 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		406D2DC02F90152600451244 /* Build configuration list for PBXNativeTarget "BlurPhotoTests" */ = {
 			isa = XCConfigurationList;
@@ -575,7 +614,7 @@
 				406D2DC22F90152600451244 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		406D2DC32F90152600451244 /* Build configuration list for PBXNativeTarget "BlurPhotoUITests" */ = {
 			isa = XCConfigurationList;
@@ -584,7 +623,7 @@
 				406D2DC52F90152600451244 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
